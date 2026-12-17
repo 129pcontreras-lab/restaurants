@@ -1,0 +1,53 @@
+body{
+    background-color: black;
+    font-family: Georgia, serif;
+    color:#036f3b
+}
+
+#header .tagline {
+    color: yellow;
+}
+
+#header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#footer{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#footer p {
+    margin: 6px 0;
+}
+
+.category{
+    padding: 50px 20px;
+}
+
+#Mains h2,
+#mains .price {
+    color: #036f3b;
+}
+
+#mains .description {
+    color: #036f3b;
+}
+
+#Kids h2, {
+
+}
+
+
+#kids .price{
+color: #036f3b;
+}
+
+h1{
+    color:red;
+}
+
+#roadhouse{
+    color: yellow;
+}
